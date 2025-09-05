@@ -1,12 +1,64 @@
-# React + Vite
+💵 Dollar to Toman Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+(React + Vite)
 
-Currently, two official plugins are available:
+این پروژه یک مبدل ساده دلار به تومان است که با استفاده از React و Vite ساخته شده است.
+در این نسخه، نرخ دلار به‌صورت دستی توسط کاربر وارد می‌شود و سپس امکان تبدیل دوطرفه بین دلار و تومان فراهم می‌گردد.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⸻
 
-## Expanding the ESLint configuration
+🚀 ویژگی‌ها
+ • استفاده از React + Vite برای سرعت و سادگی در توسعه
+ • دریافت نرخ دلار به‌صورت دستی از کاربر
+ • پشتیبانی از تبدیل دلار → تومان و تومان → دلار
+ • امکان وارد کردن اعداد همراه با , یا .
+ • جلوگیری از ورود حروف یا کاراکترهای غیرمجاز
+ • طراحی ساده، شیک و خوانا با استایل اختصاصی (CSS Module)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+⸻
+
+📦 مراحل اجرا
+
+1. نصب Node.js
+ • ابتدا مطمئن شوید که Node.js (https://nodejs.org/) روی سیستم شما نصب است.
+ • برای بررسی نصب:
+ node -v
+ npm -v
+
+2. کلون یا دانلود پروژه
+اگر Git دارید:
+git clone https://github.com/YourUsername/your-repo-name.git
+
+یا فایل پروژه را به صورت ZIP دانلود و اکسترکت کنید.
+
+3. وارد پوشه پروژه شوید:
+cd your-repo-name
+
+4. نصب وابستگی‌ها (Dependencies)
+npm install
+
+5. اجرای پروژه
+npm run dev
+
+6. باز کردن در مرورگر
+http://localhost:5173
+
+⸻
+
+🛠️ نحوه استفاده
+ 1. ابتدا نرخ فعلی دلار را در کادر مربوط به “نرخ دلار” وارد کنید.
+ 2. در بخش “مقدار دلار” عدد موردنظر را تایپ کنید تا مقدار معادل آن در تومان محاسبه شود.
+ 3. یا برعکس، در کادر “مقدار تومان” عددی وارد کنید تا مقدار دلار نمایش داده شود.
+
+⸻
+
+📂 ساختار پروژه
+.
+├── src
+│   ├── App.module.css      # استایل‌های پروژه
+│   ├── App.jsx             # نقطه شروع و کامپوننت اصلی تبدیل اپلیکیشن
+│   └── main.jsx            # ورود پروژه
+├── index.html
+├── vite.config.js
+└── package.json
